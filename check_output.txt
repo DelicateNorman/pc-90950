@@ -1,0 +1,9 @@
+Bound in (i): 3853849/3858432
+Prime torsion, convex endpoints and projector boundary passed.
+Example d, A, q, ratio: 266340 1380 193 1380/193
+Example d, A, q, ratio: 260715 1365 191 1365/191
+Example d, A, q, ratio: 507100 1100 461 1100/461
+One example in each infinite family checked.
+Weyl trace tests: 4899
+Quadratic sums: 10783
+Rejected incorrect trace norm, reversed phase and omitted kernel.
